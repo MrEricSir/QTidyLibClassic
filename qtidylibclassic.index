@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE QDOCINDEX>
+<INDEX url="" title="QTidyLibClassic Reference Documentation" version="1.0.0" project="QTidyLibClassic">
+    <namespace name="" status="active" access="public" module="qtidylibclassic">
+        <class name="QTidyAttribute" href="qtidyattribute.html" status="active" access="public" location="QTidyAttribute.h" filepath="/home/runner/work/QTidyLibClassic/QTidyLibClassic/src/QTidyAttribute.h" lineno="37" documented="true" module="QTidyLibClassic" brief="Lightweight non-owning handle wrapping a TidyLib attribute"/>
+        <class name="QTidyLibClassic" href="qtidylibclassic.html" status="active" access="public" location="QTidyLibClassic.h" filepath="/home/runner/work/QTidyLibClassic/QTidyLibClassic/src/QTidyLibClassic.h" lineno="75" documented="true" module="QTidyLibClassic" brief="Qt wrapper for classic TidyLib (2006) HTML processing"/>
+        <class name="QTidyNode" href="qtidynode.html" status="active" access="public" location="QTidyNode.h" filepath="/home/runner/work/QTidyLibClassic/QTidyLibClassic/src/QTidyNode.h" lineno="39" documented="true" module="QTidyLibClassic" brief="Lightweight non-owning handle wrapping a TidyLib DOM node"/>
+        <module name="QTidyLibClassic" href="qtidylibclassic-module.html" status="internal" seen="false" title=""/>
+    </namespace>
+</INDEX>

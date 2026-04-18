@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- QTidyLibClassic.h -->
+  <meta name="description" content="Qt wrapper for classic TidyLib (2006) HTML processing.">
+  <title>QTidyLibClassic Class | QTidyLibClassic 1.0.0</title>
+     <link rel="stylesheet" type="text/css" href="style/offline.css" /> </head>
+<body>
+<li>QTidyLibClassic</li>
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QTidyLibClassic Class</h1>
+<!-- $$$QTidyLibClassic-brief -->
+<p>Qt wrapper for classic TidyLib (2006) HTML processing. <a href="#details">More...</a></p>
+<!-- @@@QTidyLibClassic -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;QTidyLibClassic&gt;</code></td></tr>
+</table></div>
+<!-- $$$QTidyLibClassic-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>QTidyLibClassic provides a clean Qt API for converting HTML to well-formed XHTML via the classic TidyLib. It handles all buffer management, encoding conversion between QString (UTF-16) and TidyLib (UTF-8), and the multi-step parse/clean/save pipeline.</p>
+<p>After calling process(), the parsed DOM tree is accessible via root(), html(), head(), and body() accessors. The TidyDoc persists until the next process() call or until the QTidyLibClassic instance is destroyed.</p>
+<p>For the common case of converting HTML to XHTML with default options, use the static toXhtml() convenience methods:</p>
+<pre class="cpp" translate="no"><span class="type">QString</span> xhtml <span class="operator">=</span> <span class="type"><a href="qtidylibclassic.html" translate="no">QTidyLibClassic</a></span><span class="operator">::</span>toXhtml(htmlString);</pre>
+<p>For more control, create a QTidyLibClassic instance, configure options, and call process():</p>
+<pre class="cpp" translate="no"><span class="type"><a href="qtidylibclassic.html" translate="no">QTidyLibClassic</a></span> tidy;
+tidy<span class="operator">.</span>setBodyOnly(<span class="keyword">true</span>);
+tidy<span class="operator">.</span>setHideComments(<span class="keyword">true</span>);
+<span class="type">QString</span> result <span class="operator">=</span> tidy<span class="operator">.</span>process(htmlString);</pre>
+</div>
+<p><b>See also </b>toXhtml() and process().</p>
+<!-- @@@QTidyLibClassic -->
+</body>
+</html>
